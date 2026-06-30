@@ -16,6 +16,6 @@ class Language < ApplicationRecord
   default_scope { where(is_archived: false).order(name: :asc) }
 
   def is_project
-    name == "Multi-file program"
+    name == "Multi-file program" || id.to_i >= 900
   end
 end

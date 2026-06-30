@@ -163,4 +163,149 @@
     source_file: "script.fsx",
     run_cmd: "mkdir -p ~/.dotnet && touch ~/.dotnet/3.1.406.dotnetFirstUseSentinel && /usr/bin/dotnet fsi script.fsx %s"
   },
+  {
+    id: 60,
+    name: "Go (1.13.5)",
+    is_archived: false,
+    source_file: "main.go",
+    compile_cmd: "GOCACHE=/tmp/.cache/go-build /usr/local/go-1.13.5/bin/go build %s main.go",
+    run_cmd: "./main %s"
+  },
+  {
+    id: 63,
+    name: "JavaScript (Node.js 12.14.0)",
+    is_archived: false,
+    source_file: "script.js",
+    run_cmd: "/usr/local/node-12.14.0/bin/node script.js %s"
+  },
+  {
+    id: 68,
+    name: "PHP (7.4.1)",
+    is_archived: false,
+    source_file: "script.php",
+    run_cmd: "/usr/local/php-7.4.1/bin/php script.php %s"
+  },
+  {
+    id: 71,
+    name: "Python (3.8.1)",
+    is_archived: false,
+    source_file: "script.py",
+    run_cmd: "/usr/local/python-3.8.1/bin/python3 script.py %s"
+  },
+  {
+    id: 72,
+    name: "Ruby (2.7.0)",
+    is_archived: false,
+    source_file: "script.rb",
+    run_cmd: "/usr/local/ruby-2.7.0/bin/ruby script.rb %s"
+  },
+  {
+    id: 73,
+    name: "Rust (1.40.0)",
+    is_archived: false,
+    source_file: "main.rs",
+    compile_cmd: "/usr/local/rust-1.40.0/bin/rustc %s main.rs",
+    run_cmd: "./main %s"
+  },
+  {
+    id: 74,
+    name: "TypeScript (3.7.4)",
+    is_archived: false,
+    source_file: "script.ts",
+    compile_cmd: "/usr/bin/tsc %s script.ts",
+    run_cmd: "/usr/local/node-12.14.0/bin/node script.js %s"
+  },
+  {
+    id: 78,
+    name: "Kotlin (1.3.70)",
+    is_archived: false,
+    source_file: "Main.kt",
+    compile_cmd: "/usr/local/kotlin-1.3.70/bin/kotlinc %s Main.kt",
+    run_cmd: "/usr/local/kotlin-1.3.70/bin/kotlin MainKt %s"
+  },
+  {
+    id: 82,
+    name: "SQL (SQLite 3.27.2)",
+    is_archived: false,
+    source_file: "script.sql",
+    run_cmd: "/bin/cat script.sql | /usr/bin/sqlite3 db.sqlite"
+  },
+  {
+    id: 83,
+    name: "Swift (5.2.3)",
+    is_archived: false,
+    source_file: "Main.swift",
+    compile_cmd: "/usr/local/swift-5.2.3/bin/swiftc %s Main.swift",
+    run_cmd: "./Main %s"
+  },
+  {
+    id: 90,
+    name: "Dart (Zeero)",
+    is_archived: false,
+    source_file: "main.dart",
+    run_cmd: "/usr/local/dart-sdk/bin/dart main.dart %s"
+  },
+  {
+    id: 901,
+    name: "React.js Project (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 902,
+    name: "Angular Project (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 903,
+    name: "Flutter Project (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 904,
+    name: "Android Project (Java/Kotlin) (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 905,
+    name: "iOS Swift Project (External macOS Runner) (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 906,
+    name: "Frappe Framework Project (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 907,
+    name: "SQL (MySQL) (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 908,
+    name: "SQL (PostgreSQL) (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
+  {
+    id: 909,
+    name: "SQL Server (Zeero)",
+    is_archived: false,
+    source_file: "project.zip",
+    is_project: true
+  },
 ]

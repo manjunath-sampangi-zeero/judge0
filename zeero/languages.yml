@@ -1,0 +1,174 @@
+# Stable Zeero language registry for the code engine.
+#
+# Do not expose raw Judge0 IDs to the frontend. The Zeero code engine should
+# use these aliases, then translate to language_id when calling Judge0.
+
+languages:
+  php:
+    display_name: PHP
+    judge0_language_id: 68
+    execution_mode: single_file
+    source_file: script.php
+    support_status: ready_after_image_validation
+
+  ruby:
+    display_name: Ruby
+    judge0_language_id: 72
+    execution_mode: single_file
+    source_file: script.rb
+    support_status: ready_after_image_validation
+
+  kotlin:
+    display_name: Kotlin
+    judge0_language_id: 78
+    execution_mode: single_file
+    source_file: Main.kt
+    support_status: ready_after_image_validation
+
+  swift:
+    display_name: Swift
+    judge0_language_id: 83
+    execution_mode: single_file
+    source_file: Main.swift
+    support_status: linux_swift_cli
+    note: iOS app builds require the ios-swift-project external macOS runner.
+
+  dart:
+    display_name: Dart
+    judge0_language_id: 90
+    execution_mode: single_file
+    source_file: main.dart
+    support_status: requires_dart_sdk_in_image
+
+  flutter:
+    display_name: Dart / Flutter
+    judge0_language_id: 903
+    execution_mode: project_zip
+    support_status: project_runner
+    template: zeero/project-runners/flutter
+
+  typescript:
+    display_name: TypeScript
+    judge0_language_id: 74
+    execution_mode: single_file
+    source_file: script.ts
+    support_status: ready_after_image_validation
+
+  react:
+    display_name: React.js
+    judge0_language_id: 901
+    execution_mode: project_zip
+    support_status: project_runner
+    template: zeero/project-runners/react
+
+  angular:
+    display_name: Angular
+    judge0_language_id: 902
+    execution_mode: project_zip
+    support_status: project_runner
+    template: zeero/project-runners/angular
+
+  android-java:
+    display_name: Android Java
+    judge0_language_id: 904
+    execution_mode: project_zip
+    support_status: requires_android_sdk_image
+    template: zeero/project-runners/android
+
+  android-kotlin:
+    display_name: Android Kotlin
+    judge0_language_id: 904
+    execution_mode: project_zip
+    support_status: requires_android_sdk_image
+    template: zeero/project-runners/android
+
+  ios-swift:
+    display_name: iOS Swift
+    judge0_language_id: 905
+    execution_mode: external_project_runner
+    support_status: requires_macos_runner
+    note: Linux Docker cannot build real iOS apps. Route these submissions to a macOS worker.
+
+  frappe:
+    display_name: Frappe Framework
+    judge0_language_id: 906
+    execution_mode: project_zip
+    support_status: requires_frappe_image
+    template: zeero/project-runners/frappe
+
+  sql-mysql:
+    display_name: SQL MySQL
+    judge0_language_id: 907
+    execution_mode: project_zip
+    support_status: project_runner
+    template: zeero/project-runners/sql-mysql
+
+  sql-postgresql:
+    display_name: SQL PostgreSQL
+    judge0_language_id: 908
+    execution_mode: project_zip
+    support_status: project_runner
+    template: zeero/project-runners/sql-postgresql
+
+  sql-server:
+    display_name: SQL Server
+    judge0_language_id: 909
+    execution_mode: external_project_runner
+    support_status: requires_sql_server_runner
+    note: SQL Server is best isolated in a separate container or remote runner, not inside the default Judge0 worker.
+
+  java:
+    display_name: Java
+    judge0_language_id: 4
+    execution_mode: single_file
+    source_file: Main.java
+    support_status: ready
+
+  javascript:
+    display_name: JavaScript Node.js
+    judge0_language_id: 63
+    execution_mode: single_file
+    source_file: script.js
+    support_status: ready_after_image_validation
+
+  python:
+    display_name: Python
+    judge0_language_id: 71
+    execution_mode: single_file
+    source_file: script.py
+    support_status: ready_after_image_validation
+
+  c:
+    display_name: C
+    judge0_language_id: 1
+    execution_mode: single_file
+    source_file: main.c
+    support_status: ready
+
+  cpp:
+    display_name: C++
+    judge0_language_id: 2
+    execution_mode: single_file
+    source_file: main.cpp
+    support_status: ready
+
+  csharp:
+    display_name: C# .NET
+    judge0_language_id: 21
+    execution_mode: single_file
+    source_file: Main.cs
+    support_status: ready
+
+  go:
+    display_name: Go
+    judge0_language_id: 60
+    execution_mode: single_file
+    source_file: main.go
+    support_status: ready_after_image_validation
+
+  rust:
+    display_name: Rust
+    judge0_language_id: 73
+    execution_mode: single_file
+    source_file: main.rs
+    support_status: ready_after_image_validation

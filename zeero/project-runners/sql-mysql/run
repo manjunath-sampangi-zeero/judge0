@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+mysql --batch --raw < schema.sql
+mysql --batch --raw < tests.sql
+

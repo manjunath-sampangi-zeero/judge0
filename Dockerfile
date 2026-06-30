@@ -22,6 +22,16 @@ RUN apt-get update -o Acquire::Check-Valid-Until=false && \
     gem install bundler:2.1.4 && \
     npm install -g --unsafe-perm aglio@2.3.0
 
+ARG INSTALL_DART_SDK=true
+RUN if [ "$INSTALL_DART_SDK" = "true" ]; then \
+      apt-get update -o Acquire::Check-Valid-Until=false && \
+      apt-get install -y --no-install-recommends ca-certificates curl unzip && \
+      curl -fsSL https://storage.googleapis.com/dart-archive/channels/stable/release/latest/sdk/dartsdk-linux-x64-release.zip -o /tmp/dart.zip && \
+      unzip -q /tmp/dart.zip -d /usr/local && \
+      rm -f /tmp/dart.zip && \
+      rm -rf /var/lib/apt/lists/*; \
+    fi
+
 EXPOSE 2358
 
 WORKDIR /api
